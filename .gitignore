@@ -1,0 +1,30 @@
+# Data and outputs (never commit: large, and may be licence-restricted)
+data/
+outputs/
+*.zip
+*.tar
+*.tar.gz
+*.parquet
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets and local settings
+.env
+*.key
+credentials*.json
+
+# OS
+.DS_Store
+Thumbs.db

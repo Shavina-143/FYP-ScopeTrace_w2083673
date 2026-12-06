@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ScopeTrace: Linking Every Colonoscopy Finding Back to Its Video Evidence"
+type: software
+authors:
+  - family-names: Thillainathan
+    given-names: Haritha
+    affiliation: "University of Westminster"
+repository-code: "https://github.com/Shavina-143/FYP-ScopeTrace_w2083673"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-06"
+keywords:
+  - colonoscopy
+  - polyp detection
+  - clinical documentation
+  - explainable AI
+  - REAL-Colon
